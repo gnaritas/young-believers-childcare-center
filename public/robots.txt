@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://young-believers-childcare-center-demo.up.railway.app/sitemap.xml

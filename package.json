@@ -1,0 +1,13 @@
+{
+  "name": "young-believers-childcare-center",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Young Believers Child Care Center - licensed child care center, 1418 Broadway, Holdrege NE. Static template-v2 site (9 pages + 404/thanks), zero JS.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
