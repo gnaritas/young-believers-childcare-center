@@ -1,0 +1,47 @@
+{
+ "slug": "young-believers-childcare-center",
+ "biz": "Young Believers Child Care Center",
+ "matched_name": "Young Believers Child Care Center",
+ "source": "press+aligned-foundation-blog (hand receipt; GBP harvest NOMATCH 2026-12-19, pre-open shop has no own GBP listing)",
+ "harvested": "2026-12-19T08:5x-06:00",
+ "count": 4,
+ "photos": [
+  {
+   "file": "ybcc-facility-nearly-complete.jpg",
+   "bytes": 147455,
+   "w": 1080,
+   "h": 1350,
+   "sha256": "86bd083e45107648760936d4ef5b84454333d826061c13912253a119fb7e2bc1",
+   "alt": "Main room inside the new child care building, with wood-look flooring and a vaulted ceiling; hallway, new sidewalk and sod, and a second finished room",
+   "source_file": "foundation_nearly_complete.png"
+  },
+  {
+   "file": "ybcc-ribbon-cutting.jpg",
+   "bytes": 105018,
+   "w": 1100,
+   "h": 733,
+   "sha256": "2cd7ca8cbb4bbd3a33dfcfd5913e65245fd975effdf7aa92b47d9a06fc1b8af1",
+   "alt": "Community ribbon-cutting ceremony at the opening of the child care center, December 18, 2026",
+   "source_file": "ribbon.jpg"
+  },
+  {
+   "file": "ybcc-exterior-progress.jpg",
+   "bytes": 146416,
+   "w": 1100,
+   "h": 1375,
+   "sha256": "48f1472c98fb937a69e9c0961970d6dd25c0b2bbfbcd9e4f08deba4e8177274c",
+   "alt": "Exterior of the new child care building under construction, summer 2026",
+   "source_file": "foundation_exterior.png"
+  },
+  {
+   "file": "ybcc-interior-progress.jpg",
+   "bytes": 150534,
+   "w": 1100,
+   "h": 1375,
+   "sha256": "7f5e6adfbf2afa8f62e8713d8f14d3116f13b4751ed59ffb3cfd23876a565eab",
+   "alt": "Inside the new child care building during framing, summer 2026",
+   "source_file": "foundation_interior.png"
+  }
+ ],
+ "notes": "GBP re-run 2026-12-19: NOMATCH (Trinity Child Care Center auto-correct twin, city_hit=False) \u2014 shop pre-open, no own listing. Facebook page login-gated (all URL forms). Sources: ribbon.jpg = CentralNebraskaToday post-event article (caption: ribbon cutting for Young Believer's Childcare Center); foundation collages = alignedfoundationne.com blog (alignedfoundationne built the Thrive Childcare Building, new home of the center per card facts + press). Vision-checked: no conflicting business signage (AF watermark = the building's funder). thrive_groundbreaking.png excluded (rendering flyer, 'Thrive Child Care Center' sign). newsbreak flyer excluded (graphic, not a photo)."
+}
