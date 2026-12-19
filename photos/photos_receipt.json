@@ -8,37 +8,37 @@
  "photos": [
   {
    "file": "ybcc-facility-nearly-complete.jpg",
-   "bytes": 147455,
-   "w": 1080,
-   "h": 1350,
-   "sha256": "86bd083e45107648760936d4ef5b84454333d826061c13912253a119fb7e2bc1",
+   "bytes": 102686,
+   "w": 760,
+   "h": 950,
+   "sha256": "dcefdf39b1cfb163a38d1320c41450ac89b6538c32dcd5647085d8a889fca49c",
    "alt": "Main room inside the new child care building, with wood-look flooring and a vaulted ceiling; hallway, new sidewalk and sod, and a second finished room",
    "source_file": "foundation_nearly_complete.png"
   },
   {
    "file": "ybcc-ribbon-cutting.jpg",
-   "bytes": 105018,
-   "w": 1100,
-   "h": 733,
-   "sha256": "2cd7ca8cbb4bbd3a33dfcfd5913e65245fd975effdf7aa92b47d9a06fc1b8af1",
+   "bytes": 78883,
+   "w": 900,
+   "h": 600,
+   "sha256": "91b1e4ac4f10d165d8efe9faa10d316e1d88087bb4eb26e62ecaea3db6161f21",
    "alt": "Community ribbon-cutting ceremony at the opening of the child care center, December 18, 2026",
    "source_file": "ribbon.jpg"
   },
   {
    "file": "ybcc-exterior-progress.jpg",
-   "bytes": 146416,
-   "w": 1100,
-   "h": 1375,
-   "sha256": "48f1472c98fb937a69e9c0961970d6dd25c0b2bbfbcd9e4f08deba4e8177274c",
+   "bytes": 101705,
+   "w": 760,
+   "h": 950,
+   "sha256": "b7106a09e61ff8968a7dcefa02a40f4020101f9de107e9fab8c1c1f7e642c7e0",
    "alt": "Exterior of the new child care building under construction, summer 2026",
    "source_file": "foundation_exterior.png"
   },
   {
    "file": "ybcc-interior-progress.jpg",
-   "bytes": 150534,
-   "w": 1100,
-   "h": 1375,
-   "sha256": "7f5e6adfbf2afa8f62e8713d8f14d3116f13b4751ed59ffb3cfd23876a565eab",
+   "bytes": 105679,
+   "w": 760,
+   "h": 950,
+   "sha256": "1300b36cac2beb6b2e70775ec1cbaa289a866bd4305f1313f3b2146355f0aadd",
    "alt": "Inside the new child care building during framing, summer 2026",
    "source_file": "foundation_interior.png"
   }
